@@ -1,1 +1,1 @@
-Welcome to the xternal wiki!
+Welcome to the xternal wiki! XoXo
